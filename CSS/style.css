@@ -1,0 +1,254 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+}
+.nav-bar{
+    background-color: rgb(0, 0, 37);
+    display: flex;
+    justify-content: space-around;
+    font-size: 20px;
+}
+.logo{
+    width: 10%;
+    color:white;
+    /* background-color: antiquewhite; */
+    display: flex;
+  justify-content: center;
+    align-items: center;
+   
+}
+.nav-barText{
+/* background-color: aquamarine; */
+    width: 50%;
+}
+ul{
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none; 
+}
+li{
+    color: white;
+}
+.home{
+    height: 80vh;
+    background-color: rgb(35, 35, 35);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    h1{
+        font-size: 60px;
+        
+    }
+    p{
+        font-size: 20px;
+    }
+  
+}
+.home-text{
+    width: 1000px;
+    text-align: center;
+
+      button{
+        padding: 20px;
+        color: white;
+        background-color: red;
+        border-style: none;
+        border-radius: 10px;
+        width: 200px;
+        margin-top: 10px;
+        
+    }
+}
+
+.marketText{
+    text-align: center;
+    color: rgb(26, 26, 70);
+    font-size: larger;
+    margin-top: 50px;
+    .underlinediv{
+        border-bottom: 3px solid red;
+      margin-left: 45%;
+       
+    }
+
+}
+
+.Market{
+    width: 90%;
+    margin: auto;
+
+    p{
+        color: gray;
+    }
+}
+
+.cards{
+    margin-top:90px;
+    width: 90%;
+    display: flex;
+    margin: auto;
+}
+
+.card{
+    width: 30%;
+    height: 55vh;
+    background-color: rgb(212, 241, 243);
+    border-radius: 20px;
+    margin: 40px;
+
+    img{
+        width: 100%;
+        height: 210px;
+        border-radius: 20px 20px 0px 0px  ;
+    }
+
+    .cardText{
+        padding: 20px;
+    }
+}
+
+.secDiv{
+    background: linear-gradient(rgb(0, 166, 255) , rgb(40, 40, 137));
+    height: 60vh;
+    display: flex;
+    
+
+    .lDiv{
+        color: white;
+        width: 40%;
+        font-size: larger;
+        margin: auto;
+    }
+
+    .rDiv{
+             width: 40%;
+            padding: 10px;
+            margin: auto;
+
+        h2{
+            color: rgb(176, 176, 7);
+            font-size: 30px;
+
+        }
+
+        p{
+            color: white;
+            font-size: larger;
+
+        }
+    }
+
+    button{
+        padding: 20px;
+        color: white;
+        background-color: red;
+        border-style: none;
+        border-radius: 10px;
+        width: 200px;
+        margin-top: 10px;
+    }
+}
+
+.formm{
+    display: flex;
+    width: 90%;
+    padding-bottom: 20px;
+    margin: auto;
+   background-color: rgb(235, 242, 245);
+
+    .lside{
+       
+        width: 30%;
+        padding: 30px;
+    }
+
+    .rside{
+     
+        width: 55%;
+        form{
+            background-color: rgb(255, 255, 254);
+            box-shadow: 1px 1px 10px 1px gray;
+           width: 100%; 
+            padding: 30px;
+            margin: 30px;
+            input{
+                width: 100%;
+            }
+             select{
+                width: 100%;
+            }
+            textarea{
+                width: 100%;
+                    height: 15vh;
+                }
+                
+                button {
+                    padding: 10px;
+                    color: white;
+                    background-color: red;
+                    border-radius: 10px;
+                    width: 100%;
+                   
+            }
+        }
+    }
+}
+
+.footer{
+    background-color: rgb(26, 26, 70);
+
+    table{
+        width: 80%;
+        margin: auto;
+        padding: 30px;
+        
+        
+    }
+    th{
+        color: rgb(130, 130, 14);
+        border-bottom: solid red;
+    }
+    td{
+        width: 25%;
+        color: white;
+        input{
+            width: 100%;
+            padding: 10px;
+        }
+
+        button{
+              width: 50%;
+            padding: 10px;
+            color: white;
+            background-color: red;
+            
+
+        }
+    }
+    p{
+        text-align: center;
+        color: white;
+        padding-bottom: 30px;
+    }
+}
+
+.tablee{
+    width: 80%;
+    /* background-color: bisque; */
+    margin: auto;
+    padding: 10px;
+
+    h3{
+        font-size: 20px;
+        margin-left: 5px;
+        color:  rgb(26, 26, 70) ;
+    }
+    table{
+        width: 100%;
+       box-shadow: 1px 1px 10px 1px gray;
+       border-style: none;
+
+    }
+}
